@@ -6,6 +6,8 @@ Add one, then tell Ombro what you want: "help me set up my job search", "run thi
 
 | Skill | Use case | What it does |
 |---|---|---|
+| [`stockist-research`](skills/stockist-research/) | [Stockist research](https://ombro.app/use-cases/stockists/) | Shops that suit your range found and checked, a shortlist in your sheet with a reason for each, pitches drafted and replies followed up weekly. |
+| [`customer-inbox`](skills/customer-inbox/) | [Customer service](https://ombro.app/use-cases/customer-service/) | Customer email sorted twice a day, orders and tracking looked up, replies drafted from your policies, and the tricky ones set aside for you. |
 | [`job-search`](skills/job-search/) | [Job search](https://ombro.app/use-cases/job-search/) | A morning digest of roles that fit, applications drafted in your voice, a tracker, replies matched and interviews into your calendar. |
 | [`market-watch`](skills/market-watch/) | [Market watch](https://ombro.app/use-cases/market-watch/) | What competitors changed each morning, social replies drafted in your voice, every move logged, and a weekly page on the trends. |
 | [`sales-pipeline`](skills/sales-pipeline/) | [Sales](https://ombro.app/use-cases/sales/) | Leads qualified as they land, outreach drafted, replies logged, prep for each day's calls and a weekly pipeline report. |
@@ -14,6 +16,8 @@ Add one, then tell Ombro what you want: "help me set up my job search", "run thi
 | [`freelance-back-office`](skills/freelance-back-office/) | [Freelance back office](https://ombro.app/use-cases/freelancer/) | Proposals from your past work, invoices tracked, late payers chased politely and a monthly review. |
 | [`away-day`](skills/away-day/) | [Team away day](https://ombro.app/use-cases/away-day/) | Venues found and compared, the booking drafted, RSVPs and meal choices gathered, and a run sheet for the day. |
 | [`private-research`](skills/private-research/) | [Private research](https://ombro.app/use-cases/private-research/) | Interviews coded, numbers run in sandboxed code and findings written up, with your material kept on your machine. |
+| [`morning-inbox`](skills/morning-inbox/) | [Morning email digest](https://ombro.app/use-cases/email-digest/) | Overnight email sorted into a short digest, replies drafted, dates and bills caught, renewals price-checked, and the week ahead on Sundays. |
+| [`chase-quotes`](skills/chase-quotes/) | [Renovation quotes](https://ombro.app/use-cases/renovation-quotes/) | Trades found and checked, the same request to each, quiet ones chased overnight, quotes compared like for like, and the project's dates and payments kept. |
 | [`moving-house`](skills/moving-house/) | [Moving house](https://ombro.app/use-cases/moving-house/) | Everyone who needs your new address, removal quotes chased and compared, and moving day in your calendar. |
 | [`running-a-club`](skills/running-a-club/) | [Running a club](https://ombro.app/use-cases/collectors-club/) | Renewals and badges, the club diary, actions chased to done and the money checked, shared between committee members. |
 
