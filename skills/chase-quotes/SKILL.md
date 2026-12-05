@@ -3,6 +3,7 @@ name: chase-quotes
 description: Get a home renovation or building job quoted and keep it moving. Agree the scope, find and check local trades, send the same clear quote request to each once approved, chase the quiet ones overnight, compare the quotes like for like with totals worked out in code, then keep start dates, deposits and stage payments on one list with reminders. Use for getting quotes from builders, plumbers, electricians or any trade, or to plan a project.
 metadata:
   source: https://ombro.app/use-cases/renovation-quotes/
+  summary: "Finds trades, chases their quotes and compares them like for like."
   version: "1.0"
 ---
 

@@ -3,6 +3,7 @@ name: customer-inbox
 description: Look after a small brand's customer email. Read and sort new email twice a day, look up orders in the shop and the courier's tracking, draft replies in the brand's voice from its own policies, set aside complaints, refunds and anything outside the rules for the owner to decide, remember those decisions, and write a weekly note on what customers are saying. Use for customer service, support email or a shared inbox, or to set one up.
 metadata:
   source: https://ombro.app/use-cases/customer-service/
+  summary: "Sorts customer email, looks up orders and drafts replies from your policies."
   version: "1.0"
 ---
 

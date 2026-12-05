@@ -3,6 +3,7 @@ name: stockist-research
 description: Find shops and wholesalers worth pitching for a maker or small brand. Agree what a good stockist looks like, search and check shops against it, keep a shortlist in a spreadsheet with a reason for each, draft a pitch to each one in the brand's voice, then read replies and draft follow-ups every week. Use for finding stockists, retailers or wholesale accounts, or to set a search up.
 metadata:
   source: https://ombro.app/use-cases/stockists/
+  summary: "Finds shops that suit your range, and drafts a pitch to each."
   version: "1.0"
 ---
 

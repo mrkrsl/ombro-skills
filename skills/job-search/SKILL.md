@@ -3,7 +3,8 @@ name: job-search
 description: Run someone's job search. A morning digest of roles that fit their brief, applications drafted in their voice, a tracker of every application, replies matched from their inbox and interviews into their calendar. Use for any job-hunting work, or to help set one up.
 metadata:
   source: https://ombro.app/use-cases/job-search/
-  version: "1.1"
+  summary: "Finds roles that fit each morning and drafts applications in your voice."
+  version: "1.2"
 ---
 
 # Job search

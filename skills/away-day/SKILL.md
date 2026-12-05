@@ -3,7 +3,8 @@ name: away-day
 description: Organise a team away day or work event. Find and compare venues, draft the booking, announce it in Slack or by email, gather RSVPs and meal choices into a sheet, chase the quiet ones and write the run sheet for the day. Use for any team day, offsite, party or event, or to plan one.
 metadata:
   source: https://ombro.app/use-cases/away-day/
-  version: "1.0"
+  summary: "Finds and compares venues, gathers RSVPs and writes the day’s run sheet."
+  version: "1.1"
 ---
 
 # Team away day

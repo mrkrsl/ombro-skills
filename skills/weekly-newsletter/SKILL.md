@@ -3,7 +3,8 @@ name: weekly-newsletter
 description: Produce a weekly newsletter in the writer's own house style. Read the agreed sources every day and file what's worth including, draft the issue on the agreed day with gaps marked for the writer's own take, and set it up as a Mailchimp draft. Use for any newsletter or round-up.
 metadata:
   source: https://ombro.app/use-cases/newsletter/
-  version: "1.0"
+  summary: "Reads your sources and drafts each issue in your house style."
+  version: "1.1"
 ---
 
 # Weekly newsletter

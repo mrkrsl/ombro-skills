@@ -3,7 +3,8 @@ name: private-research
 description: Analyse private research material without it leaving the machine. Code interviews against a framework, run the numbers in sandboxed Python over the data files, keep the literature current and write up findings with a source for each. Best with a local model. Use for any private analysis or research.
 metadata:
   source: https://ombro.app/use-cases/private-research/
-  version: "1.0"
+  summary: "Codes interviews and runs your numbers, keeping your material on your machine."
+  version: "1.1"
 ---
 
 # Private research

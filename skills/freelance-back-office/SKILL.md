@@ -3,7 +3,8 @@ name: freelance-back-office
 description: Run a freelancer's back office. Draft proposals from their past work and rates, keep track of every invoice, draft polite reminders to late payers, review the month in figures worked out in code, and spot quiet spells early. Use for proposals, invoices, chasing payment or a monthly review.
 metadata:
   source: https://ombro.app/use-cases/freelancer/
-  version: "1.0"
+  summary: "Drafts proposals, tracks invoices and politely chases clients who pay late."
+  version: "1.1"
 ---
 
 # Freelance back office

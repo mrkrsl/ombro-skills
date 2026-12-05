@@ -3,6 +3,7 @@ name: morning-inbox
 description: Sort someone's personal email before they're up. Read what came in overnight, leave a short digest of what needs them today and what can wait, draft the replies for their yes, catch appointments, bills, renewals and forms into a list and the calendar, check renewal prices against the market ahead of time, and write a look at the week every Sunday. Use for a morning email digest, inbox triage or keeping on top of household admin, or to set one up.
 metadata:
   source: https://ombro.app/use-cases/email-digest/
+  summary: "Sorts overnight email into a short digest, drafting replies and catching dates."
   version: "1.0"
 ---
 

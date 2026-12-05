@@ -3,7 +3,8 @@ name: sales-pipeline
 description: Run the work around selling, from campaign lead to close. Qualify new leads in the CRM, draft outreach, log replies, prep each day's calls, draft follow-ups and report on the pipeline weekly. Works with HubSpot, Salesforce or a sheet. Use for any sales or lead work, or to set it up.
 metadata:
   source: https://ombro.app/use-cases/sales/
-  version: "1.0"
+  summary: "Qualifies new leads, drafts outreach and preps you for each day’s calls."
+  version: "1.1"
 ---
 
 # Sales pipeline

@@ -3,7 +3,8 @@ name: moving-house
 description: Handle the admin of moving house. Build the list of everyone who needs the new address, find and chase removal quotes, compare energy, broadband and insurance for the new home, put moving-day dates in the calendar and tick everything off. Use for any home move, or to plan one.
 metadata:
   source: https://ombro.app/use-cases/moving-house/
-  version: "1.0"
+  summary: "Tells everyone your new address, chases removal quotes and plans moving day."
+  version: "1.1"
 ---
 
 # Moving house

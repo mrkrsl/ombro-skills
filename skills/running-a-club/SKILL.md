@@ -3,7 +3,8 @@ name: running-a-club
 description: Run the admin of a club or society. Renewals and badges, the club diary, actions from committee meetings chased to done, and the money checked against members in code, with committee members' Ombros kept up to date through Your circle. Use for any club or committee work.
 metadata:
   source: https://ombro.app/use-cases/collectors-club/
-  version: "1.0"
+  summary: "Handles renewals, the club diary, committee actions and checking the money."
+  version: "1.1"
 ---
 
 # Running a club

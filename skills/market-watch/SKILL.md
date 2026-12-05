@@ -3,7 +3,8 @@ name: market-watch
 description: Keep watch on a business's market. A morning digest of what competitors changed, replies to social mentions drafted in the brand's voice, every move logged in the CRM, and a weekly page on the trends. Use for competitor, market or social monitoring, or to set one up.
 metadata:
   source: https://ombro.app/use-cases/market-watch/
-  version: "1.0"
+  summary: "Spots what competitors changed each morning and drafts your social replies."
+  version: "1.1"
 ---
 
 # Market watch

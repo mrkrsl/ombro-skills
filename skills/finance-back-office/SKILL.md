@@ -3,7 +3,8 @@ name: finance-back-office
 description: Run a small finance team's weekly back office. Check expenses in Xero or QuickBooks, match and chase missing receipts, keep the log, set aside policy questions, and write the weekly management report with every figure worked out in code. Use for expenses, receipts or management reporting.
 metadata:
   source: https://ombro.app/use-cases/finance-back-office/
-  version: "1.0"
+  summary: "Checks expenses, chases receipts and writes a weekly management report."
+  version: "1.1"
 ---
 
 # Finance back office
