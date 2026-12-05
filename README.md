@@ -57,7 +57,9 @@ skills/job-search/
 scripts/build_zips.sh
 ```
 
-writes one `.zip` per skill to `dist/`, each holding the skill's folder.
+writes one `.zip` per skill to `dist/`, each holding the skill's folder, and `dist/skills.json`: an index of every skill (name, title, one-line summary, version, use case, zip name, size and SHA-256) that Ombro reads to list the skills you can add. Attach the zips and `skills.json` to each release.
+
+The one-line summary lives in each skill's front matter, as `summary` under `metadata`. Ombro shows it under the skill's title; the model never reads it, so it can be written for people.
 
 ## Improving a skill
 
